@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="96" viewBox="0 0 480 96" role="img" aria-label="DynamicLand — Lightweight, smooth Dynamic Island overlay for Android (13+)">
+  <defs>
+    <style>
+      .micro {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+        font-size: 9.5px;
+        font-weight: 600;
+        letter-spacing: 1.1px;
+        fill: #a37e89;
+      }
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        fill: #f8f1f3;
+      }
+      .desc {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+        font-size: 12px;
+        fill: #cbb0b8;
+      }
+      .lang {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+        font-size: 11px;
+        font-weight: 500;
+        fill: #f8f1f3;
+      }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="479" height="95" rx="16" ry="16" fill="#230a11" stroke="#4d1c29" stroke-width="1" />
+
+  <g transform="translate(20, 15)" fill="none" stroke="#d97a92" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 3h4.5a2 2 0 0 1 2 2v8.5a1.5 1.5 0 0 0-1.5-1.5H2z" />
+    <path d="M15 3h-4.5a2 2 0 0 0-2 2v8.5a1.5 1.5 0 0 1 1.5-1.5H15z" />
+  </g>
+  <text x="43" y="26" class="micro">SELECTED WORK</text>
+
+  <rect x="381" y="13" width="61" height="21" rx="7" ry="7" fill="#35121d" stroke="#5e2535" stroke-width="1" />
+  <text x="411.5" y="27" text-anchor="middle" class="lang">Kotlin</text>
+
+  <g transform="translate(449, 16.5)" fill="none" stroke="#d97a92" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 10L11 3" />
+    <path d="M5 3h6v6" />
+  </g>
+
+  <text x="20" y="54" class="title">DynamicLand</text>
+  <text x="20" y="75" class="desc">Lightweight, smooth Dynamic Island overlay for Android (13+)</text>
+</svg>

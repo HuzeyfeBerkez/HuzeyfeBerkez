@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="68" viewBox="0 0 480 68" role="img" aria-label="For the weight of this world... is not yours alone">
+  <defs>
+    <style>
+      .quote {
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: 17.5px;
+        font-style: italic;
+        letter-spacing: 0.2px;
+        fill: #eedbe1;
+      }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="479" height="67" rx="16" ry="16" fill="#1d080e" stroke="#4d1c29" stroke-width="1" />
+  <text x="240" y="40" text-anchor="middle" class="quote">"For the weight of this world... is not yours alone"</text>
+</svg>
